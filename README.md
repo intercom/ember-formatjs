@@ -1,6 +1,6 @@
 # ember-formatjs
 
-## Main purpose
+## Main purpose tessts
 
 [ember-intl](https://ember-intl.github.io/ember-intl/) is the most common solution for managing translations in Ember apps. It provides a number of useful tools to format messages in both code and template files, and even includes test-helpers.
 
