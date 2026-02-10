@@ -71,7 +71,7 @@
     "qunit": "2.21.0",
     "qunit-dom": "3.4.0",
     "release-plan": "^0.16.0",
-    "webpack": "5.99.6"
+    "webpack": "5.104.1"
   },
   "peerDependencies": {
     "ember-intl": "^7.1.8"
